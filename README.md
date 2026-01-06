@@ -1,8 +1,6 @@
 # MarkovBook
 
-一个简单的备忘录，让注意力具有Markov Property，让思考和行动只关注有限的上下文，消除循环依赖，使因果关系和解析流程始终保持清晰
-
----
+一个简单的备忘录，让注意力具有Markov Property，让思考和行动只关注有限的上下文，消除循环依赖，使因果关系和解析流程始终保持清晰；人类太脆弱太不完美，短时记忆似乎不超过128K，找个记事本作为自己的
 
 ## 使用 CLI 部署
 
@@ -34,10 +32,8 @@ npm install
 npm run dev
 ```
 
-| 服务 | 地址 |
-|------|------|
-| 前端 | http://localhost:53210 |
-| API  | http://localhost:53211/api |
+前端：`http://localhost:53210`
+API:`http://localhost:53211/api`
 
 数据存储于本地 `./markov-data/`
 
